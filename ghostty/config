@@ -1,0 +1,17 @@
+shell-integration = zsh
+theme = light:vague,dark:vague
+font-size = 14
+font-family = JetBrainsMono
+adjust-cell-height = "10%"
+
+# Keybinds
+# split navigation
+keybind = super+h=goto_split:left
+keybind = super+j=goto_split:down
+keybind = super+k=goto_split:up
+keybind = super+l=goto_split:right
+# tab navigation
+keybind = ctrl+j=next_tab
+keybind = ctrl+k=previous_tab
+
+keybind = shift+enter=text:\n
